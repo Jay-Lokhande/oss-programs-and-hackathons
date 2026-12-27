@@ -123,6 +123,7 @@ Browse **current** events here (college hackathons change weekly).
 | Major League Hacking (MLH) | Global | [mlh.io](https://mlh.io/) | [2026 season schedule](https://www.mlh.com/seasons/2026/events), Global Hack Week |
 | Devfolio | Global / India | [devfolio.co/hackathons](https://devfolio.co/hackathons) | Student hackathons hub |
 | Devpost | Global | [devpost.com/hackathons](https://devpost.com/hackathons) | Sponsor & online events |
+| Hackathon Calendar | Global / China | [hackathon.51winwin.com/en](https://hackathon.51winwin.com/en) | English and Chinese listings with separate registration and submission dates |
 | Hack2Skill | India | [hack2skill.com](https://hack2skill.com/) | Gov & enterprise |
 | Unstop | India | [unstop.com/hackathons](https://unstop.com/hackathons) | Campus & national |
 | HackerEarth | Global | [hackerearth.com/challenges/hackathon](https://www.hackerearth.com/challenges/hackathon/) | Hiring-linked |
